@@ -58,8 +58,8 @@ The Mental Health Chatbot is a MERN Stack application designed to assist users i
 
 ### Contact
 For any queries or contributions, feel free to reach out to me:
-- **Author**: Byas Yadav
-- **Email**: byasyadav371@example.com
+- **Author**: Vishwas Mishra
+- **Email**: vishwasmishra2995@gmail.com
 
 ### Snapshots
 ![image](https://github.com/user-attachments/assets/dff3860f-7874-48d5-80f0-51de590c003a)
